@@ -4,8 +4,8 @@ package org.example;
 // RM: 558209
 
 public class Apdex {
-    public double calcularApdex(double s, double to, double ta) {
-        return (s + (to / 2)) / ta;
+    public double calcularApdex(double rs, double rto, double toa) {
+        return (rs + (rto / 2)) / toa;
     }
 }
 

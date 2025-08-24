@@ -7,7 +7,7 @@ import org.junit.jupiter.api.*;
 public class ApdexTest {
 
     private Apdex apdex;
-    private final double TOTAL_AMOSTRAS = 558209; // Meu RM
+    private final double TOTAL_AMOSTRAS = 558209;
 
     @BeforeEach
     public void setup() {
